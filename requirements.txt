@@ -1,0 +1,10 @@
+torch
+torchvision
+datasets
+huggingface_hub
+timm
+tqdm
+matplotlib
+seaborn
+scikit-learn
+Pillow
